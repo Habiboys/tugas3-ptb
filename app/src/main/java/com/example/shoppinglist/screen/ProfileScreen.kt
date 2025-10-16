@@ -31,7 +31,7 @@ fun ProfileScreen() {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Image(
-            painter = painterResource(id = R.drawable.fertek),
+            painter = painterResource(id = R.drawable.aik_0093),
             contentDescription = "Foto Profil",
             modifier = Modifier
                 .size(120.dp)
